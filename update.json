@@ -1,0 +1,12 @@
+{
+  "latest_version": "1.0.0",
+  "latest_version_code": 1,
+  "release_date": "2026-06-28",
+  "download_url": "https://github.com/<USER>/weaveos-releases/releases/download/v1.0.0/weaveos-v1.0.0.apk",
+  "changelog": [
+    "🎉 पहला रिलीज़ — WeaveOS v1.0.0",
+    "👥 मल्टी-प्रोफाइल सपोर्ट (मालिक/सहायक)",
+    "📋 साप्ताहिक हिसाब-किताब सिस्टम",
+    "📦 ऑर्डर ट्रैकिंग और डिलीवरी मैनेजमेंट"
+  ]
+}
